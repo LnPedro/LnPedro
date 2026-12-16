@@ -100,7 +100,15 @@ Breve descrição do problema e da solução desenvolvida.
 [Repositório](LINK_DO_REPOSITORIO) | [Demonstração](LINK_DA_DEMO)
 
 -->
+## 📊 GitHub Analytics
 
+<p align="center">
+  <a href="https://github.com/LnPedro">
+    <img width="90%" src="https://streak-stats.demolab.com/?user=LnPedro&theme=tokyonight&hide_border=true&locale=pt_BR"/>
+  </a>
+</p>
+
+---
 ---
 
 ## 🌐 Contato
